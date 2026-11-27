@@ -7,8 +7,10 @@ Coordinate agents through a shared blackboard: versioned JSON entries, knowledge
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-blackboard-coordinator
+pip install "git+https://github.com/Trysac/u223-blackboard-coordinator"
 ```
 
 ## Quick Start
